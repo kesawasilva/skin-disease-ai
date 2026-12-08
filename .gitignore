@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Dataset is too big for GitHub, never upload it
+data/
+*.zip
+
+# Secrets
+.streamlit/secrets.toml
+
+# VS Code / OS
+.vscode/
+.DS_Store
