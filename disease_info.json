@@ -1,0 +1,52 @@
+{
+  "Eczema": {
+    "description": "Eczema is a common inflammatory skin condition that causes dry, itchy, red, rough or cracked patches of skin. It tends to come and go in flare-ups.",
+    "causes": "A mix of an overactive immune response and a weakened skin barrier. Genetics, irritants (harsh soaps, detergents), allergens, dry weather, sweating and stress can trigger flare-ups.",
+    "treatment": "Moisturise several times a day with a fragrance-free cream or ointment. Take short lukewarm showers and avoid known triggers. Over-the-counter hydrocortisone cream can help for short periods. A doctor can prescribe stronger steroid creams or other medicines. See a doctor if the skin oozes, forms yellow crusts, or you get a fever, as this can mean infection."
+  },
+  "Atopic_Dermatitis": {
+    "description": "Atopic dermatitis is the most common type of eczema. It usually starts in childhood and causes intensely itchy, red, dry skin, often in the elbow and knee creases, face and hands.",
+    "causes": "Runs in families and is linked with asthma and hay fever. A defective skin barrier plus an overactive immune system. Triggers include allergens, irritants, dry air and stress.",
+    "treatment": "Daily moisturising, avoiding triggers, and gentle skin care. Doctors may prescribe topical steroids, calcineurin inhibitors, or newer targeted medicines for moderate-to-severe cases. Avoid scratching and keep nails short."
+  },
+  "Melanoma": {
+    "description": "Melanoma is a serious type of skin cancer that develops in pigment-producing cells. It may appear as a new dark spot or a mole that changes in size, shape or colour.",
+    "causes": "Mainly ultraviolet (UV) damage from sun or tanning beds, especially repeated sunburns. Risk is higher with fair skin, many moles, or a family history of melanoma.",
+    "treatment": "THIS NEEDS URGENT MEDICAL ATTENTION. Do not try to treat it yourself. See a dermatologist as soon as possible. Early melanoma is usually cured by surgically removing it. Advanced cases may need immunotherapy, targeted therapy, or other treatments."
+  },
+  "Basal_Cell_Carcinoma": {
+    "description": "Basal cell carcinoma (BCC) is the most common skin cancer. It often looks like a pearly or waxy bump, or a sore that bleeds, scabs and does not heal. It grows slowly and rarely spreads, but it can damage nearby tissue.",
+    "causes": "Long-term sun exposure and past sunburns. Fair skin, older age and a history of tanning increase the risk.",
+    "treatment": "See a dermatologist. Treatment usually means surgical removal (including Mohs surgery), and sometimes creams, freezing, or radiation for small superficial cases. Do not delay, since BCC does not go away on its own."
+  },
+  "Melanocytic_Nevi": {
+    "description": "Melanocytic nevi are common moles: harmless clusters of pigment cells that appear as small brown, tan or pink spots.",
+    "causes": "Genetics and sun exposure during childhood and young adulthood.",
+    "treatment": "Usually no treatment is needed. Check your moles regularly using the ABCDE rule (Asymmetry, Border irregular, Colour varied, Diameter over 6 mm, Evolving). See a doctor if a mole changes, bleeds, itches or looks different from others. Use sunscreen."
+  },
+  "Benign_Keratosis": {
+    "description": "Benign keratosis-like lesions include harmless growths such as sun spots (solar lentigines) and seborrheic keratoses. They are usually flat or slightly raised brown patches.",
+    "causes": "Skin ageing and cumulative sun exposure. They are not contagious.",
+    "treatment": "Usually no treatment is needed. If they are irritated or bothersome, a doctor can remove them by freezing or scraping. Have any lesion that changes quickly, bleeds or looks unusual checked, since some skin cancers look similar."
+  },
+  "Psoriasis_Lichen_Planus": {
+    "description": "Psoriasis causes thick, red patches covered with silvery scales, often on elbows, knees and scalp. Lichen planus causes itchy, flat, purplish bumps on skin or inside the mouth. Both are long-lasting inflammatory conditions.",
+    "causes": "Both involve the immune system attacking the skin. Psoriasis runs in families and can be triggered by stress, infections, injury to the skin, or certain medicines. The cause of lichen planus is often unknown; some medicines and infections may trigger it.",
+    "treatment": "See a doctor for a proper diagnosis. Treatments include moisturisers, steroid creams, vitamin D creams, light therapy (phototherapy), and tablets or injections for severe disease. Avoid scratching and known triggers."
+  },
+  "Seborrheic_Keratosis": {
+    "description": "Seborrheic keratoses are common, harmless, waxy or 'stuck-on' looking brown or black growths that appear with age.",
+    "causes": "Mostly ageing and genetics. They are not contagious and not cancer.",
+    "treatment": "No treatment is needed unless they are irritated or for cosmetic reasons, in which case a doctor can freeze or scrape them off. See a doctor if one bleeds, changes quickly or looks different from the rest."
+  },
+  "Fungal_Infections": {
+    "description": "Fungal skin infections include ringworm (tinea), athlete's foot and candidiasis. They often cause itchy, red, scaly, ring-shaped patches, or red moist areas in skin folds.",
+    "causes": "Fungi that thrive in warm, moist places. They spread through skin-to-skin contact, shared towels or clothing, and damp shoes or changing rooms.",
+    "treatment": "Keep the area clean and dry. Over-the-counter antifungal creams (such as clotrimazole or terbinafine) used for 2-4 weeks usually work. Do not share towels. See a doctor if it affects the scalp or nails, covers a large area, or does not improve, since tablets may be needed."
+  },
+  "Warts_Viral_Infections": {
+    "description": "Warts are rough, small growths caused by a virus. Molluscum contagiosum causes small, smooth, dome-shaped bumps with a dimple in the centre.",
+    "causes": "Warts are caused by human papillomavirus (HPV); molluscum by a poxvirus. Both spread by skin contact and shared towels or surfaces.",
+    "treatment": "Many warts and molluscum bumps clear on their own over months to years. Salicylic acid treatments or freezing can speed up wart removal. Avoid scratching or picking, which spreads them. See a doctor for warts on the face or genitals or if they are painful or spreading."
+  }
+}
